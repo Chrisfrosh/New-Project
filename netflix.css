@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: url('neflix3.jpeg');
+    height: 100vh;
+    color: white;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    position: relative;
+}
+
+.logo {
+    width: 150px;
+    cursor: pointer;
+}
+
+.btn {
+    background-color: #e50914;
+    border: none;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #f40612;
+}
+
+.hero {
+    height: calc(100vh - 100px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.email {
+    padding: 16px;
+    width: 350px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    border-radius: 2px;
+}
+
+.btn-get-started {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 16px 24px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background 0.3s;
+}
+
+.btn-get-started:hover {
+    background-color: #f40612;
+}
+

@@ -1,0 +1,112 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 14.4953px;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+.login{
+    border: 2px solid black;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+.nav-link{
+     text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.head1{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 20px;
+}
+.cases{
+    text-decoration: underline black;
+    color: grey;
+}
+.title{
+    text-align: center;
+    font-size: 36px;
+    padding-top: 50px;
+   
+}
+.dropdown{
+    width: 15px;
+    height: 15px;
+    margin-left: 5px;
+}
+.project{
+    text-align: center;
+    font-size: 2.3328rem;
+    margin-top: 20px;
+    color: rgb(62 84 163);
+    font-family: var(--font-barlow);
+    --tw-text-opacity: 1;
+    line-height: 1.1;
+    font-weight: 700;
+}
+.description{
+    text-align: center;
+    color: gray;
+    font-size: 22px;
+    margin-top: 20px;
+}
+.submit{
+    background:linear-gradient(90deg, orange , orangered);
+    justify-content: center;
+    color:white;
+    font-size: 25px;
+    font-weight: bold;
+    border: 2px solid orange;
+    border-radius: 70px;
+    padding:15px 30px;
+    margin-left: 40%;
+    cursor: pointer;
+}
+.submit:hover{
+    background: linear-gradient(90deg, red, pink);
+}
+.cases:hover{
+    text-decoration: none;
+}
+.pro{
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    border-radius: 3px;
+    padding: 2px 4px;
+    margin-left: 4px;
+}
+.navbar ul li .dropdown-menu{
+    display: none;
+    
+}
+
+.navbar ul li:hover .dropdown-menu{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    background: linear-gradient(90deg, orange, orangered);
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+.navbar ul li .dropdown-menu li a{
+    color: black;
+    text-decoration: none;
+}

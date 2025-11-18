@@ -1,0 +1,41 @@
+.box1{
+    border:2px solid black;
+    width:150px;
+    height:150px;
+    
+}
+.box2{
+    border: 2px solid blanchedalmond;
+    background: linear-gradient(90deg,red ,pink);
+    border-radius: 20px;
+    width:150px;
+    height:150px;
+
+}
+.box3{
+    border:2px solid burlywood;
+    background: linear-gradient(90deg, orangered );
+    width:150px;
+    height:150px;
+}
+.box{
+    justify-self: center;
+}
+.box .box1 label{
+    justify-self: center;
+}
+.dropddown{
+    position: relative;
+}
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    background-color: aqua;
+    min-width:130px;
+    box-shadow: 0px, 8px, 16px ,0px;
+}g 
+.dropdown:hover .dropdown-menu{
+    display: block;
+
+}
+

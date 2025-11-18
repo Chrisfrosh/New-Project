@@ -1,0 +1,52 @@
+/*
+.form{
+    margin-left: 350px;
+    margin-right: 400px;
+    padding-bottom: 10px;
+    border:2px solid orange;
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-top: 0;
+    border-radius: 50px;
+    background-color: aliceblue;
+    width: 400px;
+    height: 500px;
+    align-content: center;
+}
+.input{
+    width: 350px;
+    height: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.btn{
+    background-color: green;
+    width:300px;
+    margin-left: 40px;
+}
+*/
+.frm{
+    padding-bottom: 10px;
+    border:2px solid orange;
+    text-align: center;
+    padding-top: 0;
+    border-radius: 50px;
+    background-color: aliceblue;
+    width: 500px;
+    height: 400px;
+    justify-self: center;
+    box-shadow: 10px 10px 10px 10px rgba(0.5,0.5,0.5,0.5);
+}
+.input{
+    width: 350px;
+    height: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.btn{
+    background-color: green;
+    width:300px;
+    margin-left: 30px;
+    justify-content: center;
+    border-radius: 10px;
+}
